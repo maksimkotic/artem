@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель — Новые грани</title>
+    <link rel="stylesheet" href="../styles/admin.css">
+</head>
+<body>
+
+<div class="admin-wrapper">
+    
+    <!-- Боковая панель -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <img src="../images/лого.png" alt="Лого" class="sidebar-logo">
+            <h2>Админ-панель</h2>
+        </div>
+        <nav class="sidebar-menu">
+            <a href="#" class="active"><span>📊</span> Дашборд</a>
+            <a href="#"><span>🎨</span> Услуги</a>
+            <a href="#"><span>🖼️</span> Галерея</a>
+            <a href="#"><span>📰</span> Новости</a>
+            <a href="#"><span>👥</span> Заявки</a>
+            <a href="#"><span>👤</span> Пользователи</a>
+            <a href="../page/main.html" target="_blank"><span>🌐</span> На сайт</a>
+        </nav>
+    </aside>
+
+    <!-- Основное содержание -->
+    <div class="main-content">
+        <!-- Верхняя панель -->
+        <header class="topbar">
+            <h1>Дашборд</h1>
+            <div class="topbar-right">
+                <span>Администратор</span>
+                <button onclick="logout()" class="logout-btn">Выйти</button>
+            </div>
+        </header>
+
+        <!-- Контент -->
+        <div class="content">
+            <h2>Добро пожаловать в админ-панель</h2>
+            <p>Здесь вы можете полностью управлять сайтом «Новые грани».</p>
+
+            <!-- Статистика -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>12</h3>
+                    <p>Активных услуг</p>
+                </div>
+                <div class="stat-card">
+                    <h3>47</h3>
+                    <p>Заявок от родителей</p>
+                </div>
+                <div class="stat-card">
+                    <h3>28</h3>
+                    <p>Фото в галерее</p>
+                </div>
+                <div class="stat-card">
+                    <h3>8</h3>
+                    <p>Опубликованных новостей</p>
+                </div>
+            </div>
+
+            <!-- Быстрые действия -->
+            <h3 style="margin-top: 40px;">Быстрые действия</h3>
+            <div class="quick-actions">
+                <button onclick="alert('Переход к управлению услугами')">Добавить услугу</button>
+                <button onclick="alert('Переход к галерее')">Загрузить фото в галерею</button>
+                <button onclick="alert('Переход к новостям')">Добавить новость</button>
+                <button onclick="alert('Просмотр заявок')">Просмотреть заявки</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function logout() {
+    if(confirm("Вы действительно хотите выйти?")) {
+        window.location.href = "../auth/login.html";
+    }
+}
+</script>
+
+</body>
+</html>
